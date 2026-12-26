@@ -1,5 +1,31 @@
-- repo: manjaro_unstable
-  subrepo: extra
+- repo: aur
+  srcname: amfora-git
+  binname: amfora-git
+  visiblename: amfora-git
+  version: 1.9.2.r27.gea9c7f2
+  origversion: 1.9.2.r27.gea9c7f2-1
+  status: rolling
+  summary: Terminal browser for the Gemini protocol
+  maintainers:
+    - lovetocode999@aur
+  licenses:
+    - GPL3
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: amfora
+  binnames:
+    - amfora
+  visiblename: amfora
+  version: 1.11.0
+  origversion: 1.11.0-1
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - ecliptik@gmail.com
+  categories:
+    - misc
+- repo: artix
+  subrepo: world
   srcname: amfora
   binname: amfora
   visiblename: amfora
@@ -9,33 +35,32 @@
   summary: Terminal browser for the Gemini protocol
   licenses:
     - GPL-3.0-only
-- repo: parrot
-  subrepo: parrot/main
-  srcname: amfora
-  binnames:
-    - amfora
-  visiblename: amfora
-  version: 1.10.0
-  origversion: 1.10.0-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - ecliptik@gmail.com
-    - nilesh@debian.org
-  categories:
-    - misc
-- repo: nix_stable_24_05
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
   srcname: amfora
   visiblename: amfora
-  version: 1.10.0
-  origversion: null
+  version: 1.9.2
+  origversion: 1.9.2-bp156.1.4
   status: outdated
-  summary: A fancy terminal browser for the Gemini protocol
-  maintainers:
-    - ext0l@riseup.net
+  summary: CLI/Terminal based gemini browser
   licenses:
-    - GPL-3.0
-- repo: manjaro_testing
+    - GPL-3.0-only
+  categories:
+    - Unspecified
+- repo: alpine_edge
+  subrepo: community
+  srcname: amfora
+  binname: amfora
+  visiblename: amfora
+  version: 1.11.0
+  origversion: 1.11.0-r11
+  status: newest
+  summary: terminal browser for the Gemini protocol
+  maintainers:
+    - omni@gitlab.alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: arch
   subrepo: extra
   srcname: amfora
   binname: amfora
@@ -111,6 +136,21 @@
     - omni@gitlab.alpinelinux.org
   licenses:
     - GPL-3.0-or-later
+- repo: deepin_25
+  subrepo: community
+  srcname: amfora
+  binnames:
+    - amfora
+  visiblename: amfora
+  version: 1.10.0
+  origversion: 1.10.0-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - ecliptik@gmail.com
+    - nilesh@debian.org
+  categories:
+    - misc
 - repo: alpine_3_23
   subrepo: community
   srcname: amfora
@@ -150,53 +190,6 @@
     - omni@gitlab.alpinelinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: amfora
-  binname: amfora
-  visiblename: amfora
-  version: 1.11.0
-  origversion: 1.11.0-r11
-  status: newest
-  summary: terminal browser for the Gemini protocol
-  maintainers:
-    - omni@gitlab.alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: arch
-  subrepo: extra
-  srcname: amfora
-  binname: amfora
-  visiblename: amfora
-  version: 1.11.0
-  origversion: 1.11.0-1
-  status: newest
-  summary: Terminal browser for the Gemini protocol
-  licenses:
-    - GPL-3.0-only
-- repo: aur
-  srcname: amfora-git
-  binname: amfora-git
-  visiblename: amfora-git
-  version: 1.9.2.r27.gea9c7f2
-  origversion: 1.9.2.r27.gea9c7f2-1
-  status: rolling
-  summary: Terminal browser for the Gemini protocol
-  maintainers:
-    - lovetocode999@aur
-  licenses:
-    - GPL3
-- repo: artix
-  subrepo: world
-  srcname: amfora
-  binname: amfora
-  visiblename: amfora
-  version: 1.11.0
-  origversion: 1.11.0-1
-  status: newest
-  summary: Terminal browser for the Gemini protocol
-  licenses:
-    - GPL-3.0-only
 - repo: debian_12
   subrepo: bookworm/main
   srcname: amfora
@@ -263,35 +256,6 @@
   visiblename: amfora
   version: 1.11.0
   origversion: 1.11.0-2
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - ecliptik@gmail.com
-  categories:
-    - misc
-- repo: deepin_25
-  subrepo: community
-  srcname: amfora
-  binnames:
-    - amfora
-  visiblename: amfora
-  version: 1.10.0
-  origversion: 1.10.0-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - ecliptik@gmail.com
-    - nilesh@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: amfora
-  binnames:
-    - amfora
-  visiblename: amfora
-  version: 1.11.0
-  origversion: 1.11.0-1
   status: newest
   maintainers:
     - team+pkg-go@tracker.debian.org
@@ -404,16 +368,22 @@
     - MPL-2.0
   categories:
     - net-client
-- repo: pacstall
-  srcname: amfora-bin
-  binname: amfora-bin
-  visiblename: amfora-bin
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: amfora
+  binnames:
+    - amfora
+    - amfora-debuginfo
+    - amfora-debugsource
+  visiblename: amfora
   version: 1.11.0
-  origversion: 1.11.0-1
+  origversion: 1.11.0-4.2
   status: newest
-  summary: Amfora aims to be the best looking Gemini client with the most features
-  maintainers:
-    - elsie19@pm.me
+  summary: CLI/Terminal based gemini browser
+  licenses:
+    - GPL-3.0-only
+  categories:
+    - Unspecified
 - repo: liguros_stable
   srcname: net-client/amfora
   visiblename: net-client/amfora
@@ -490,6 +460,39 @@
   summary: Terminal browser for the Gemini protocol
   licenses:
     - GPL-3.0-only
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: amfora
+  binname: amfora
+  visiblename: amfora
+  version: 1.11.0
+  origversion: 1.11.0-1
+  status: newest
+  summary: Terminal browser for the Gemini protocol
+  licenses:
+    - GPL-3.0-only
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: amfora
+  binname: amfora
+  visiblename: amfora
+  version: 1.11.0
+  origversion: 1.11.0-1
+  status: newest
+  summary: Terminal browser for the Gemini protocol
+  licenses:
+    - GPL-3.0-only
+- repo: nix_stable_24_05
+  srcname: amfora
+  visiblename: amfora
+  version: 1.10.0
+  origversion: null
+  status: outdated
+  summary: A fancy terminal browser for the Gemini protocol
+  maintainers:
+    - ext0l@riseup.net
+  licenses:
+    - GPL-3.0
 - repo: nix_stable_24_11
   srcname: amfora
   visiblename: amfora
@@ -568,34 +571,6 @@
     - ports@openbsd.org
   categories:
     - net
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: amfora
-  visiblename: amfora
-  version: 1.9.2
-  origversion: 1.9.2-bp156.1.4
-  status: outdated
-  summary: CLI/Terminal based gemini browser
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - Unspecified
-- repo: opensuse_tumbleweed
-  subrepo: src-oss
-  srcname: amfora
-  binnames:
-    - amfora
-    - amfora-debuginfo
-    - amfora-debugsource
-  visiblename: amfora
-  version: 1.11.0
-  origversion: 1.11.0-4.2
-  status: newest
-  summary: CLI/Terminal based gemini browser
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - Unspecified
 - repo: opensuse_network_tumbleweed
   srcname: amfora
   binnames:
@@ -611,6 +586,31 @@
     - GPL-3.0-only
   categories:
     - Unspecified
+- repo: pacstall
+  srcname: amfora-bin
+  binname: amfora-bin
+  visiblename: amfora-bin
+  version: 1.11.0
+  origversion: 1.11.0-1
+  status: newest
+  summary: Amfora aims to be the best looking Gemini client with the most features
+  maintainers:
+    - elsie19@pm.me
+- repo: parrot
+  subrepo: parrot/main
+  srcname: amfora
+  binnames:
+    - amfora
+  visiblename: amfora
+  version: 1.10.0
+  origversion: 1.10.0-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - ecliptik@gmail.com
+    - nilesh@debian.org
+  categories:
+    - misc
 - repo: parrot
   subrepo: parrot-updates/main
   srcname: amfora
